@@ -1,0 +1,5 @@
+# game files stay on your own computer
+SLUS_219.02
+*.iso
+*.ARC
+__pycache__/

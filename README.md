@@ -6,13 +6,11 @@ it works on an pcsx2 emulator, I haven't tested it on others. Still haven't test
 
 ## How to use it
 
-You need the original USA iso and Python 3. Run this in this folder:
+You need your own original, unmodified USA iso and [Python 3](https://www.python.org/downloads/). This repo has no game files, only the changes. Download it and run this in its folder:
 
     python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.0.iso"
 
-It makes a new iso and doesn't change the original.
-
-You can also replace only the SLUS file with [apache2](https://www.psx-place.com/resources/apache-by-sonix-2004.697/), but then the card descriptions in the game still show the old numbers.
+It checks your iso, makes a new modded one and doesn't change the original. You need about 4 GB of free space.
 
 Start the game normally. An old save state brings back the old stats.
 
@@ -27,6 +25,6 @@ Start the game normally. An old save state brings back the old stats.
 
 ## Files
 
-- `SLUS_219.02`: the modified game file
-- `card_text.json`: the new card descriptions (they are in `D00.ARC`)
-- `build_iso.py`: makes the modded iso
+- `build_iso.py`: patches the original iso
+- `patch.json`: the changed bytes
+- `make_patch.py`: makes a new `patch.json` from an original and a modded iso (only needed to develop the mod)
