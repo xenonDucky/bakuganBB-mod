@@ -1,0 +1,622 @@
+[
+[
+4001712,
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +50 G-Power.",
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +100 G-Power."
+],
+[
+4001984,
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +100 G-Power.",
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +150 G-Power."
+],
+[
+4004224,
+"Gorem gets +200 G-Power.",
+"Gorem gets +400 G-Power."
+],
+[
+4004384,
+"Hydranoid gets +200 G-Power.",
+"Hydranoid gets +400 G-Power."
+],
+[
+4004528,
+"Dual Hydranoid gets +400 G-Power.",
+"Dual Hydranoid gets +200 G-Power."
+],
+[
+4004688,
+"Dragonoid gets +200 G-Power.",
+"Dragonoid gets +400 G-Power."
+],
+[
+4004848,
+"Delta Dragonoid \u246d gets +400 G-Power.",
+"Delta Dragonoid \u246d gets +200 G-Power."
+],
+[
+4005040,
+"Storm Skyress gets +400 G-Power.",
+"Storm Skyress gets +200 G-Power."
+],
+[
+4005200,
+"Tentaclear gets +200 G-Power.",
+"Tentaclear gets +400 G-Power."
+],
+[
+4005344,
+"Tigrerra gets +200 G-Power.",
+"Tigrerra gets +400 G-Power."
+],
+[
+4005488,
+"Blade Tigrerra gets +400 G-Power.",
+"Blade Tigrerra gets +200 G-Power."
+],
+[
+4005648,
+"Preyas gets +200 G-Power.",
+"Preyas gets +400 G-Power."
+],
+[
+4005792,
+"Hammer Gorem gets +400 G-Power.",
+"Hammer Gorem gets +200 G-Power."
+],
+[
+4005936,
+"Skyress gets +200 G-Power.",
+"Skyress gets +400 G-Power."
+],
+[
+4006080,
+"Cycloid gets +200 G-Power.",
+"Cycloid gets +400 G-Power."
+],
+[
+4006224,
+"Sirenoid gets +200 G-Power.",
+"Sirenoid gets +400 G-Power."
+],
+[
+4006368,
+"Fortress gets +200 G-Power.",
+"Fortress gets +400 G-Power."
+],
+[
+4006512,
+"Harpus gets +200 G-Power.",
+"Harpus gets +400 G-Power."
+],
+[
+4010784,
+"If you have Pyrus and Darkus Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Pyrus and Darkus Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+4011072,
+"If you have Ventus and Haos Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Ventus and Haos Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+4011376,
+"If you have Subterra and Aquos Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Subterra and Aquos Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+4011696,
+"If your opponent's Bakugan is Subterra and your Bakugan is Pyrus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Subterra and your Bakugan is Pyrus, your Bakugan gets +300 G-Power."
+],
+[
+4012000,
+"If your opponent's Bakugan is Haos and your Bakugan is Subterra, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Haos and your Bakugan is Subterra, your Bakugan gets +300 G-Power."
+],
+[
+4012304,
+"If your opponent's Bakugan is Darkus and your Bakugan is Haos, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Darkus and your Bakugan is Haos, your Bakugan gets +300 G-Power."
+],
+[
+4012592,
+"If your opponent's Bakugan is Aquos and your Bakugan is Darkus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Aquos and your Bakugan is Darkus, your Bakugan gets +300 G-Power."
+],
+[
+4012880,
+"If your opponent's Bakugan is Ventus and your Bakugan is Aquos, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Ventus and your Bakugan is Aquos, your Bakugan gets +300 G-Power."
+],
+[
+4013168,
+"If your opponent's Bakugan is Pyrus and your Bakugan is Ventus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Pyrus and your Bakugan is Ventus, your Bakugan gets +300 G-Power."
+],
+[
+4014864,
+"Leonidas gets +200 G-Power.",
+"Leonidas gets +400 G-Power."
+],
+[
+4015008,
+"Omega Leonidas gets +400 G-Power.",
+"Omega Leonidas gets +200 G-Power."
+],
+[
+4015184,
+"Vladitor gets +200 G-Power.",
+"Vladitor gets +400 G-Power."
+],
+[
+4015344,
+"Battle Ax Vladitor gets +400 G-Power.",
+"Battle Ax Vladitor gets +200 G-Power."
+],
+[
+6297520,
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +50 G-Power.",
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +100 G-Power."
+],
+[
+6297792,
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +100 G-Power.",
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +150 G-Power."
+],
+[
+6300032,
+"Gorem gets +200 G-Power.",
+"Gorem gets +400 G-Power."
+],
+[
+6300192,
+"Hydranoid gets +200 G-Power.",
+"Hydranoid gets +400 G-Power."
+],
+[
+6300336,
+"Dual Hydranoid gets +400 G-Power.",
+"Dual Hydranoid gets +200 G-Power."
+],
+[
+6300496,
+"Dragonoid gets +200 G-Power.",
+"Dragonoid gets +400 G-Power."
+],
+[
+6300656,
+"Delta Dragonoid \u246d gets +400 G-Power.",
+"Delta Dragonoid \u246d gets +200 G-Power."
+],
+[
+6300848,
+"Storm Skyress gets +400 G-Power.",
+"Storm Skyress gets +200 G-Power."
+],
+[
+6301008,
+"Tentaclear gets +200 G-Power.",
+"Tentaclear gets +400 G-Power."
+],
+[
+6301152,
+"Tigrerra gets +200 G-Power.",
+"Tigrerra gets +400 G-Power."
+],
+[
+6301296,
+"Blade Tigrerra gets +400 G-Power.",
+"Blade Tigrerra gets +200 G-Power."
+],
+[
+6301456,
+"Preyas gets +200 G-Power.",
+"Preyas gets +400 G-Power."
+],
+[
+6301600,
+"Hammer Gorem gets +400 G-Power.",
+"Hammer Gorem gets +200 G-Power."
+],
+[
+6301744,
+"Skyress gets +200 G-Power.",
+"Skyress gets +400 G-Power."
+],
+[
+6301888,
+"Cycloid gets +200 G-Power.",
+"Cycloid gets +400 G-Power."
+],
+[
+6302032,
+"Sirenoid gets +200 G-Power.",
+"Sirenoid gets +400 G-Power."
+],
+[
+6302176,
+"Fortress gets +200 G-Power.",
+"Fortress gets +400 G-Power."
+],
+[
+6302320,
+"Harpus gets +200 G-Power.",
+"Harpus gets +400 G-Power."
+],
+[
+6306592,
+"If you have Pyrus and Darkus Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Pyrus and Darkus Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+6306880,
+"If you have Ventus and Haos Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Ventus and Haos Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+6307184,
+"If you have Subterra and Aquos Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Subterra and Aquos Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+6307504,
+"If your opponent's Bakugan is Subterra and your Bakugan is Pyrus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Subterra and your Bakugan is Pyrus, your Bakugan gets +300 G-Power."
+],
+[
+6307808,
+"If your opponent's Bakugan is Haos and your Bakugan is Subterra, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Haos and your Bakugan is Subterra, your Bakugan gets +300 G-Power."
+],
+[
+6308112,
+"If your opponent's Bakugan is Darkus and your Bakugan is Haos, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Darkus and your Bakugan is Haos, your Bakugan gets +300 G-Power."
+],
+[
+6308400,
+"If your opponent's Bakugan is Aquos and your Bakugan is Darkus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Aquos and your Bakugan is Darkus, your Bakugan gets +300 G-Power."
+],
+[
+6308688,
+"If your opponent's Bakugan is Ventus and your Bakugan is Aquos, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Ventus and your Bakugan is Aquos, your Bakugan gets +300 G-Power."
+],
+[
+6308976,
+"If your opponent's Bakugan is Pyrus and your Bakugan is Ventus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Pyrus and your Bakugan is Ventus, your Bakugan gets +300 G-Power."
+],
+[
+6310672,
+"Leonidas gets +200 G-Power.",
+"Leonidas gets +400 G-Power."
+],
+[
+6310816,
+"Omega Leonidas gets +400 G-Power.",
+"Omega Leonidas gets +200 G-Power."
+],
+[
+6310992,
+"Vladitor gets +200 G-Power.",
+"Vladitor gets +400 G-Power."
+],
+[
+6311152,
+"Battle Ax Vladitor gets +400 G-Power.",
+"Battle Ax Vladitor gets +200 G-Power."
+],
+[
+554108848,
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +50 G-Power.",
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +100 G-Power."
+],
+[
+554109120,
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +100 G-Power.",
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +150 G-Power."
+],
+[
+554111360,
+"Gorem gets +200 G-Power.",
+"Gorem gets +400 G-Power."
+],
+[
+554111520,
+"Hydranoid gets +200 G-Power.",
+"Hydranoid gets +400 G-Power."
+],
+[
+554111664,
+"Dual Hydranoid gets +400 G-Power.",
+"Dual Hydranoid gets +200 G-Power."
+],
+[
+554111824,
+"Dragonoid gets +200 G-Power.",
+"Dragonoid gets +400 G-Power."
+],
+[
+554111984,
+"Delta Dragonoid \u246d gets +400 G-Power.",
+"Delta Dragonoid \u246d gets +200 G-Power."
+],
+[
+554112176,
+"Storm Skyress gets +400 G-Power.",
+"Storm Skyress gets +200 G-Power."
+],
+[
+554112336,
+"Tentaclear gets +200 G-Power.",
+"Tentaclear gets +400 G-Power."
+],
+[
+554112480,
+"Tigrerra gets +200 G-Power.",
+"Tigrerra gets +400 G-Power."
+],
+[
+554112624,
+"Blade Tigrerra gets +400 G-Power.",
+"Blade Tigrerra gets +200 G-Power."
+],
+[
+554112784,
+"Preyas gets +200 G-Power.",
+"Preyas gets +400 G-Power."
+],
+[
+554112928,
+"Hammer Gorem gets +400 G-Power.",
+"Hammer Gorem gets +200 G-Power."
+],
+[
+554113072,
+"Skyress gets +200 G-Power.",
+"Skyress gets +400 G-Power."
+],
+[
+554113216,
+"Cycloid gets +200 G-Power.",
+"Cycloid gets +400 G-Power."
+],
+[
+554113360,
+"Sirenoid gets +200 G-Power.",
+"Sirenoid gets +400 G-Power."
+],
+[
+554113504,
+"Fortress gets +200 G-Power.",
+"Fortress gets +400 G-Power."
+],
+[
+554113648,
+"Harpus gets +200 G-Power.",
+"Harpus gets +400 G-Power."
+],
+[
+554117920,
+"If you have Pyrus and Darkus Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Pyrus and Darkus Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+554118208,
+"If you have Ventus and Haos Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Ventus and Haos Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+554118512,
+"If you have Subterra and Aquos Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Subterra and Aquos Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+554118832,
+"If your opponent's Bakugan is Subterra and your Bakugan is Pyrus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Subterra and your Bakugan is Pyrus, your Bakugan gets +300 G-Power."
+],
+[
+554119136,
+"If your opponent's Bakugan is Haos and your Bakugan is Subterra, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Haos and your Bakugan is Subterra, your Bakugan gets +300 G-Power."
+],
+[
+554119440,
+"If your opponent's Bakugan is Darkus and your Bakugan is Haos, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Darkus and your Bakugan is Haos, your Bakugan gets +300 G-Power."
+],
+[
+554119728,
+"If your opponent's Bakugan is Aquos and your Bakugan is Darkus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Aquos and your Bakugan is Darkus, your Bakugan gets +300 G-Power."
+],
+[
+554120016,
+"If your opponent's Bakugan is Ventus and your Bakugan is Aquos, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Ventus and your Bakugan is Aquos, your Bakugan gets +300 G-Power."
+],
+[
+554120304,
+"If your opponent's Bakugan is Pyrus and your Bakugan is Ventus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Pyrus and your Bakugan is Ventus, your Bakugan gets +300 G-Power."
+],
+[
+554122000,
+"Leonidas gets +200 G-Power.",
+"Leonidas gets +400 G-Power."
+],
+[
+554122144,
+"Omega Leonidas gets +400 G-Power.",
+"Omega Leonidas gets +200 G-Power."
+],
+[
+554122320,
+"Vladitor gets +200 G-Power.",
+"Vladitor gets +400 G-Power."
+],
+[
+554122480,
+"Battle Ax Vladitor gets +400 G-Power.",
+"Battle Ax Vladitor gets +200 G-Power."
+],
+[
+556404656,
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +50 G-Power.",
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +100 G-Power."
+],
+[
+556404928,
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +100 G-Power.",
+"If your Bakugan's attribute is different than opponent's, your Bakugan gains +150 G-Power."
+],
+[
+556407168,
+"Gorem gets +200 G-Power.",
+"Gorem gets +400 G-Power."
+],
+[
+556407328,
+"Hydranoid gets +200 G-Power.",
+"Hydranoid gets +400 G-Power."
+],
+[
+556407472,
+"Dual Hydranoid gets +400 G-Power.",
+"Dual Hydranoid gets +200 G-Power."
+],
+[
+556407632,
+"Dragonoid gets +200 G-Power.",
+"Dragonoid gets +400 G-Power."
+],
+[
+556407792,
+"Delta Dragonoid \u246d gets +400 G-Power.",
+"Delta Dragonoid \u246d gets +200 G-Power."
+],
+[
+556407984,
+"Storm Skyress gets +400 G-Power.",
+"Storm Skyress gets +200 G-Power."
+],
+[
+556408144,
+"Tentaclear gets +200 G-Power.",
+"Tentaclear gets +400 G-Power."
+],
+[
+556408288,
+"Tigrerra gets +200 G-Power.",
+"Tigrerra gets +400 G-Power."
+],
+[
+556408432,
+"Blade Tigrerra gets +400 G-Power.",
+"Blade Tigrerra gets +200 G-Power."
+],
+[
+556408592,
+"Preyas gets +200 G-Power.",
+"Preyas gets +400 G-Power."
+],
+[
+556408736,
+"Hammer Gorem gets +400 G-Power.",
+"Hammer Gorem gets +200 G-Power."
+],
+[
+556408880,
+"Skyress gets +200 G-Power.",
+"Skyress gets +400 G-Power."
+],
+[
+556409024,
+"Cycloid gets +200 G-Power.",
+"Cycloid gets +400 G-Power."
+],
+[
+556409168,
+"Sirenoid gets +200 G-Power.",
+"Sirenoid gets +400 G-Power."
+],
+[
+556409312,
+"Fortress gets +200 G-Power.",
+"Fortress gets +400 G-Power."
+],
+[
+556409456,
+"Harpus gets +200 G-Power.",
+"Harpus gets +400 G-Power."
+],
+[
+556413728,
+"If you have Pyrus and Darkus Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Pyrus and Darkus Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+556414016,
+"If you have Ventus and Haos Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Ventus and Haos Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+556414320,
+"If you have Subterra and Aquos Bakugan in your hand, the Bakugan in the battle gets +200 G-Power.",
+"If you have Subterra and Aquos Bakugan in your hand, the Bakugan in the battle gets +300 G-Power."
+],
+[
+556414640,
+"If your opponent's Bakugan is Subterra and your Bakugan is Pyrus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Subterra and your Bakugan is Pyrus, your Bakugan gets +300 G-Power."
+],
+[
+556414944,
+"If your opponent's Bakugan is Haos and your Bakugan is Subterra, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Haos and your Bakugan is Subterra, your Bakugan gets +300 G-Power."
+],
+[
+556415248,
+"If your opponent's Bakugan is Darkus and your Bakugan is Haos, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Darkus and your Bakugan is Haos, your Bakugan gets +300 G-Power."
+],
+[
+556415536,
+"If your opponent's Bakugan is Aquos and your Bakugan is Darkus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Aquos and your Bakugan is Darkus, your Bakugan gets +300 G-Power."
+],
+[
+556415824,
+"If your opponent's Bakugan is Ventus and your Bakugan is Aquos, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Ventus and your Bakugan is Aquos, your Bakugan gets +300 G-Power."
+],
+[
+556416112,
+"If your opponent's Bakugan is Pyrus and your Bakugan is Ventus, your Bakugan gets +200 G-Power.",
+"If your opponent's Bakugan is Pyrus and your Bakugan is Ventus, your Bakugan gets +300 G-Power."
+],
+[
+556417808,
+"Leonidas gets +200 G-Power.",
+"Leonidas gets +400 G-Power."
+],
+[
+556417952,
+"Omega Leonidas gets +400 G-Power.",
+"Omega Leonidas gets +200 G-Power."
+],
+[
+556418128,
+"Vladitor gets +200 G-Power.",
+"Vladitor gets +400 G-Power."
+],
+[
+556418288,
+"Battle Ax Vladitor gets +400 G-Power.",
+"Battle Ax Vladitor gets +200 G-Power."
+]
+]
