@@ -8,11 +8,18 @@ it works on an pcsx2 emulator, I haven't tested it on others. Still haven't test
 
 You need your own original, unmodified USA iso and [Python 3](https://www.python.org/downloads/). This repo has no game files, only the changes. Download it and run this in its folder:
 
-    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.1.iso"
+    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.5.iso"
 
 It checks your iso, makes a new modded one and doesn't change the original. You need about 4 GB of free space.
 
 Start the game normally. An old save state brings back the old stats.
+
+## What's changed in v1.5
+
+- **Warius:** now available from the start in Pyrus, Aquos and Darkus, with 360 G and his own Gold card. He is Shuji's new favorite and leads four of his decks.
+- **Silver cards in decks:** 57 decks got a Silver card that suits their attribute, so some opponents are harder.
+- **Shuji:** deck 2 is now Aquos and deck 3 is Pyrus.
+- **Deck fixes:** replaced ability cards that could never work in their deck, and gave the Preyas forms in one of Jewls' decks the right values.
 
 ## What's changed in v1.1
 
