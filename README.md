@@ -8,11 +8,15 @@ it works on an pcsx2 emulator, I haven't tested it on others. Still haven't test
 
 You need your own original, unmodified USA iso and [Python 3](https://www.python.org/downloads/). This repo has no game files, only the changes. Download it and run this in its folder:
 
-    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.0.iso"
+    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.1.iso"
 
 It checks your iso, makes a new modded one and doesn't change the original. You need about 4 GB of free space.
 
 Start the game normally. An old save state brings back the old stats.
+
+## What's changed in v1.1
+
+- **Battle arena:** all six decks are unlocked for every character.
 
 ## What's changed in v1.0
 
