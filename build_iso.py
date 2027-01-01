@@ -68,8 +68,13 @@ def main():
     print('Copying the ISO...')
     try:
         shutil.copyfile(src, dst)
-        with open(dst, 'r+b') as f:
+        with open(src, 'rb') as o, open(dst, 'r+b') as f:
             for p in patch:
+                # Game data used in a second place comes from your own ISO.
+                for to, start, length in p.get('copies', []):
+                    o.seek(p['at'] + start)
+                    f.seek(p['at'] + to)
+                    f.write(o.read(length))
                 for offset, data in p['changes']:
                     f.seek(p['at'] + offset)
                     f.write(bytes.fromhex(data))

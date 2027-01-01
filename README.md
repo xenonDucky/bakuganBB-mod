@@ -8,11 +8,17 @@ it works on an pcsx2 emulator, I haven't tested it on others. Still haven't test
 
 You need your own original, unmodified USA iso and [Python 3](https://www.python.org/downloads/). This repo has no game files, only the changes. Download it and run this in its folder:
 
-    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.5.iso"
+    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.6.iso"
 
 It checks your iso, makes a new modded one and doesn't change the original. You need about 4 GB of free space.
 
 Start the game normally. An old save state brings back the old stats.
+
+## What's changed in v1.6
+
+- **Alice replaces Masquerade:** he uses her model in battle and in the story, because she is Masquerade after all. She moves like Runo and has Jenny's battle ending, but keeps Masquerade's name, portrait and voice.
+- **Lip-sync:** her mouth follows Masquerade's lines. "Gate Card, Open!" is now in sync too, in the original game his mouth started too late.
+- **Not tested yet:** story cutscenes 16, 17, 19 and 21 still use animations made for Masquerade, so she may look odd there.
 
 ## What's changed in v1.5
 
@@ -37,5 +43,5 @@ Start the game normally. An old save state brings back the old stats.
 ## Files
 
 - `build_iso.py`: patches the original iso
-- `patch.json`: the changed bytes
+- `patch.json`: the changed bytes, and which parts of your own iso to reuse in another place
 - `make_patch.py`: makes a new `patch.json` from an original and a modded iso (only needed to develop the mod)
