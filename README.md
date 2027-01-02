@@ -8,11 +8,18 @@ it works on an pcsx2 emulator, I haven't tested it on others. Still haven't test
 
 You need your own original, unmodified USA iso and [Python 3](https://www.python.org/downloads/). This repo has no game files, only the changes. Download it and run this in its folder:
 
-    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.6.iso"
+    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.7.iso"
 
 It checks your iso, makes a new modded one and doesn't change the original. You need about 4 GB of free space.
 
 Start the game normally. An old save state brings back the old stats.
+
+## What's changed in v1.7
+
+- **Alice's victories and special throw:** she now moves like Jewls when she wins a battle, wins with two Bakugan on one card or uses a special throw.
+- **New line:** when she wins a battle she catches her Bakugan, winks and says "You missed your chance!" instead of laughing.
+- **Rare victory:** if all your Bakugan are standing at the start of your turn, you pick one, and you win its card if it's still standing on your next turn. She now moves like Runo there and says "You haven't seen anything yet!".
+- **Eyes:** her blinks and winks close all the way in the animations she got from Jewls.
 
 ## What's changed in v1.6
 
