@@ -8,11 +8,25 @@ it works on an pcsx2 emulator, I haven't tested it on others. Still haven't test
 
 You need your own original, unmodified USA iso and [Python 3](https://www.python.org/downloads/). This repo has no game files, only the changes. Download it and run this in its folder:
 
-    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.7.iso"
+    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.8.iso"
 
 It checks your iso, makes a new modded one and doesn't change the original. You need about 4 GB of free space.
 
 Start the game normally. An old save state brings back the old stats.
+
+## What's changed in v1.8
+
+The opponents are harder: 79 of the 101 decks have changed.
+
+- **Partner decks:** most level 10 decks now have two or three of the character's partner Bakugan. The Gate and Ability Cards on levels 9 and 10 suit their decks better.
+- **Attribute combos:** Billy, Klaus, Chan Lee, Julio and Komba have a +300 card against the attribute they beat, on every level. Klaus has +400 combos instead in his two decks with three attributes.
+- **Shuji:** a heavyweight with high G-Power, who blocks the Ability Cards of the weaker side. Warius leads all his decks.
+- **Akira:** a thief with weak Bakugan, who swaps G-Power with you. Centipoid leads all his decks.
+- **Jewls:** attribute combos, roulette cards, and the Subterra and Darkus Preyas that the original game has but never uses.
+- **Jenny:** mixed attributes, with Gate Cards that reward three different ones. Siege leads all her decks.
+- **Final battle:** Marduk has his three Battle Ax Vladitors from the original game again, instead of three Omega Leonidas.
+- **Centipoid:** 340 G instead of 400, with better stats. Centipoids you already own probably keep their old values.
+- **Upgrades:** fixed opponents' Bakugan that were too strong or too weak for their level.
 
 ## What's changed in v1.7
 
