@@ -8,11 +8,19 @@ it works on an pcsx2 emulator, I haven't tested it on others. Still haven't test
 
 You need your own original, unmodified USA iso and [Python 3](https://www.python.org/downloads/). This repo has no game files, only the changes. Download it and run this in its folder:
 
-    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.8.iso"
+    python build_iso.py "Bakugan - Battle Brawlers (USA).iso" "Bakugan - Rebalanced v1.9.iso"
 
 It checks your iso, makes a new modded one and doesn't change the original. You need about 4 GB of free space.
 
 Start the game normally. An old save state brings back the old stats.
+
+## What's changed in v1.9
+
+- **Naga:** a Bakugan whose model is on the disc, but who was never used in the game. He is now a playable Darkus Bakugan with a white and purple ball and his own pictures. He moves like Dragonoid.
+- **Final battle:** Marduk now has three Nagas, with the same G-Power and stats as the Battle Ax Vladitors they replace.
+- **Marduk's deck 6:** the same Naga with a level 1 Battle Ax Vladitor and a level 1 Vladitor. You can pick it in the battle arena. In the last story tournament Marduk uses deck 5 instead.
+- **Hard story mode:** your opponents and partners in the story's tournaments and fixed battles always play on Hard. The tutorial hasn't changed, and in free battles you still pick the difficulty yourself.
+- **Not tested yet:** the final battle with Naga, and the whole story on Hard.
 
 ## What's changed in v1.8
 
